@@ -1,32 +1,3 @@
 {
-  "items": [
-    {
-      "url": "https://www.manager.dev/newsletter/an-engineering-manager-s-crazy-year",
-      "title": "An Engineering Manager's crazy year",
-      "source": "Anton Zaides (via The Pragmatic Engineer)",
-      "week": "2026-11-29",
-      "resend": true
-    },
-    {
-      "url": "https://lethain.com/passing-100-prs-in-a-week/",
-      "title": "Shipping 100+ PRs to production in a week",
-      "source": "Irrational Exuberance (Will Larson)",
-      "week": "2026-11-29",
-      "resend": true
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
-      "title": "How Anthropic builds software in 2026 with Katelyn Lesse",
-      "source": "The Pragmatic Engineer",
-      "week": "2026-11-29",
-      "resend": true
-    },
-    {
-      "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
-      "title": "Deterministic Simulation Testing",
-      "source": "Martin Fowler",
-      "week": "2026-11-29",
-      "resend": true
-    }
-  ]
+  "items": []
 }
