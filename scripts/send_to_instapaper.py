@@ -52,14 +52,19 @@ def add_to_instapaper(username, password, url, title):
             return resp.status
     except urllib.error.HTTPError as err:
         return err.code
+    except (urllib.error.URLError, TimeoutError, OSError) as err:
+        # Network trouble: report it as a failure so the item stays queued
+        # and everything sent so far still gets logged.
+        print(f"network error: {err}")
+        return None
 
 
 def main():
     dry_run = os.environ.get("DRY_RUN") == "1"
     username = os.environ.get("INSTAPAPER_USERNAME", "")
     password = os.environ.get("INSTAPAPER_PASSWORD", "")
-    if not dry_run and not username:
-        sys.exit("INSTAPAPER_USERNAME is not set (add it as a repo secret).")
+    if not dry_run and not (username and password):
+        sys.exit("INSTAPAPER_USERNAME and INSTAPAPER_PASSWORD must be set (add them as repo secrets).")
 
     queue = load(QUEUE, {"items": []})
     sent_log = load(SENT_LOG, {"items": []})
@@ -71,7 +76,7 @@ def main():
     already = {entry["url"] for entry in sent_log["items"]}
     remaining, failures = [], 0
 
-    for item in pending:
+    for i, item in enumerate(pending):
         url, title = item["url"].strip(), (item.get("title") or "").strip()
         if url in already and not item.get("resend"):
             print(f"skip (already sent): {title or url}")
@@ -94,7 +99,7 @@ def main():
             remaining.append(item)
             if status == 403:
                 print("Stopping: credentials were rejected.")
-                remaining.extend(pending[pending.index(item) + 1:])
+                remaining.extend(pending[i + 1:])
                 break
 
     if not dry_run:
