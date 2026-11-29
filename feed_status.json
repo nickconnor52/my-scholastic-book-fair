@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:15:29.016061+00:00",
+  "updated": "2026-11-29T16:33:48.890096+00:00",
   "feeds": [
     {
       "name": "Simon Willison \u2013 agentic-engineering",
@@ -59,11 +59,11 @@
     },
     {
       "name": "Tidy First? (Kent Beck)",
-      "url": "https://tidyfirst.substack.com/feed",
-      "ok": false,
-      "http_status": 403,
-      "entries": 0,
-      "error": "<unknown>:2:1326: not well-formed (invalid token)"
+      "url": "https://newsletter.kentbeck.com/feed",
+      "ok": true,
+      "http_status": 200,
+      "entries": 20,
+      "error": null
     },
     {
       "name": "Irrational Exuberance (Will Larson)",
