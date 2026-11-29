@@ -1,7 +1,16 @@
 {
-  "updated": "2026-11-29T16:33:48.890096+00:00",
+  "updated": "2026-11-29T18:41:45.301679+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "title": "Bob’s Company",
+      "source": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published": "2026-11-28T00:00:00+00:00",
+      "first_seen": "2026-11-29T18:41:45.301679+00:00",
+      "summary": "Bob loves cars and is a former software engineer turned small business owner. In 1999, at the age of 21, he built a thingamabob and sold a few thousand copies when you could make money with that. Over the next 27 years he has built out a small software company selling software to car enthusiasts and mechanics that employs 16 engineers. He hasn’t been hands on for two decades but his software company still sells various random niche software for the same people. He never paid his employees particularly well, but he has never let anyone go and people had a stable place to work. Personally he has"
+    },
     {
       "url": "https://lethain.com/independent-reproduction-of-results/",
       "title": "Shaping the industry through independent reproduction of results within our companies",
