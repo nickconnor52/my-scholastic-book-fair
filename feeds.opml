@@ -13,7 +13,7 @@
       <outline type="rss" text="The Pragmatic Engineer" title="The Pragmatic Engineer" xmlUrl="https://newsletter.pragmaticengineer.com/feed" htmlUrl="https://newsletter.pragmaticengineer.com/"/>
       <outline type="rss" text="Register Spill (Thorsten Ball)" title="Register Spill (Thorsten Ball)" xmlUrl="https://registerspill.thorstenball.com/feed" htmlUrl="https://registerspill.thorstenball.com/"/>
       <outline type="rss" text="Armin Ronacher" title="Armin Ronacher" xmlUrl="https://lucumr.pocoo.org/feed.atom" htmlUrl="https://lucumr.pocoo.org/"/>
-      <outline type="rss" text="Tidy First? (Kent Beck)" title="Tidy First? (Kent Beck)" xmlUrl="https://tidyfirst.substack.com/feed" htmlUrl="https://tidyfirst.substack.com/"/>
+      <outline type="rss" text="Tidy First? (Kent Beck)" title="Tidy First? (Kent Beck)" xmlUrl="https://newsletter.kentbeck.com/feed" htmlUrl="https://newsletter.kentbeck.com/"/>
       <outline type="rss" text="Irrational Exuberance (Will Larson)" title="Irrational Exuberance (Will Larson)" xmlUrl="https://lethain.com/feeds/" htmlUrl="https://lethain.com/"/>
     </outline>
   </body>
