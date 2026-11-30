@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T18:41:45.301679+00:00",
+  "updated": "2026-11-30T23:24:33.843416+00:00",
   "window_days": 28,
   "items": [
     {
@@ -289,15 +289,6 @@
       "published": "2026-11-03T16:58:22+00:00",
       "first_seen": "2026-11-16T22:27:19.398851+00:00",
       "summary": "We invited readers to write about how building software changed, in an essay challenge. Many of you took part, and today we’re sharing the winning piece from a strong set of entries"
-    },
-    {
-      "url": "https://newsletter.kentbeck.com/p/not-a-copier",
-      "title": "Not A Copier",
-      "source": "Tidy First? (Kent Beck)",
-      "author": "Kent Beck",
-      "published": "2026-11-02T14:17:37+00:00",
-      "first_seen": "2026-11-29T16:33:48.890096+00:00",
-      "summary": "A highly skilled product manager, former colleague, told me they wanted to treat the genie like a copier."
     }
   ]
 }
