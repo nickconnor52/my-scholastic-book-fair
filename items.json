@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-02T07:58:41.754313+00:00",
+  "updated": "2026-12-03T12:37:49.886385+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "title": "How Ramp builds with AI",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-02T16:56:36+00:00",
+      "first_seen": "2026-12-03T12:37:49.886385+00:00",
+      "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products."
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
       "title": "Inside Ramp's AI Transformation",
