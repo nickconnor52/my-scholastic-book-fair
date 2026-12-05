@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-04T19:03:37.255029+00:00",
+  "updated": "2026-12-05T18:46:30.855747+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://martinfowler.com/fragments/2026-12-05.html",
+      "title": "Fragments: December 5",
+      "source": "Martin Fowler",
+      "author": "Martin Fowler (martin@martinfowler.com)",
+      "published": "2026-12-05T14:40:00+00:00",
+      "first_seen": "2026-12-05T18:46:30.855747+00:00",
+      "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is massive popular resentment of how politicians and tech executives are putting themselves above the law. S"
+    },
     {
       "url": "https://newsletter.kentbeck.com/p/human-needs-genie-needs",
       "title": "Human Needs >> Genie Needs",
@@ -298,15 +307,6 @@
       "published": "2026-11-08T08:24:03+00:00",
       "first_seen": "2026-11-16T22:27:19.398851+00:00",
       "summary": "Interesting & joyful things from the previous week"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-summit-2027",
-      "title": "The Pragmatic Summit 2027",
-      "source": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-11-06T19:39:15+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "The Summit is back in San Francisco, for the second year, and registrations are open for February 10, 2027"
     }
   ]
 }
