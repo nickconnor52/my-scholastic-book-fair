@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-05T18:46:30.855747+00:00",
+  "updated": "2026-12-06T18:44:20.509949+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://lethain.com/security-strategy/",
+      "title": "Approaching security as risks accelerate.",
+      "source": "Irrational Exuberance (Will Larson)",
+      "author": null,
+      "published": "2026-12-06T13:00:00+00:00",
+      "first_seen": "2026-12-06T18:44:20.509949+00:00",
+      "summary": "As is often the case recently, it’s been an interesting week on security with the NSA’s advisory , rampant speculation on Twitter, and the excellent writeup from Filippo Valsorda . Behind this specific issue, though, is an even more important theme: the rate of security findings is going to continue accelerating over the next several years, and every engineering organization has to figure out a strategy for navigating that. With the hope that it will be useful, this is my high-level summary of the strategy that we’re taking at Imprint . Diagnosis: what’s changed? Before solving a problem, you "
+    },
     {
       "url": "https://martinfowler.com/fragments/2026-12-05.html",
       "title": "Fragments: December 5",
@@ -298,15 +307,6 @@
       "published": "2026-11-09T00:00:00+00:00",
       "first_seen": "2026-11-16T22:27:19.398851+00:00",
       "summary": "For our last movie night we watched Princess Mononoke . I remembered loving that movie when I was younger, but watching it as an adult made me once again realize how Miyazaki has a way of expressing diverging sides without picking one. The film shows people, animals and spirits with legitimate and largely incompatible needs, and each faction is further engaged in infighting. A central arc of the story is Lady Eboshi’s Irontown, which gives people who were largely rejected by society work, protection and dignity. She gives shelter and work to those who have leprosy and to former sex workers. Th"
-    },
-    {
-      "url": "https://registerspill.thorstenball.com/p/joy-and-curiosity-105",
-      "title": "Joy & Curiosity #105",
-      "source": "Register Spill (Thorsten Ball)",
-      "author": "Thorsten Ball",
-      "published": "2026-11-08T08:24:03+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "Interesting & joyful things from the previous week"
     }
   ]
 }
