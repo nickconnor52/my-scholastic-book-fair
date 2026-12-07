@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T18:44:20.509949+00:00",
+  "updated": "2026-12-07T23:49:50.979097+00:00",
   "window_days": 28,
   "items": [
     {
@@ -289,24 +289,6 @@
       "published": "2026-11-10T14:10:00+00:00",
       "first_seen": "2026-11-16T22:27:19.398851+00:00",
       "summary": "Long-horizon agents can automate complex tasks that take days or weeks to complete and involve multiple exchanges with people and external systems. Many things can go wrong during this time, including process crashes, network failures, and unanticipated real-world behavior. Kiran Prakash explains durable execution: an emerging pattern that helps agents recover from these failures and move towards their goal. In this programming model, the runtime keeps a record of the result of each step that interacts with the outside world so that, when a failure occurs, the program runs again, completed ste"
-    },
-    {
-      "url": "https://newsletter.kentbeck.com/p/thinkie-what-fact",
-      "title": "Thinkie: What Fact?",
-      "source": "Tidy First? (Kent Beck)",
-      "author": "Kent Beck",
-      "published": "2026-11-09T13:37:31+00:00",
-      "first_seen": "2026-11-29T16:33:48.890096+00:00",
-      "summary": "“When you have eliminated the impossible, whatever remains, however improbable, must be the truth.”"
-    },
-    {
-      "url": "https://lucumr.pocoo.org/2026/11/9/irontown/",
-      "title": "AI and Irontown",
-      "source": "Armin Ronacher",
-      "author": "Armin Ronacher",
-      "published": "2026-11-09T00:00:00+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "For our last movie night we watched Princess Mononoke . I remembered loving that movie when I was younger, but watching it as an adult made me once again realize how Miyazaki has a way of expressing diverging sides without picking one. The film shows people, animals and spirits with legitimate and largely incompatible needs, and each faction is further engaged in infighting. A central arc of the story is Lady Eboshi’s Irontown, which gives people who were largely rejected by society work, protection and dignity. She gives shelter and work to those who have leprosy and to former sex workers. Th"
     }
   ]
 }
