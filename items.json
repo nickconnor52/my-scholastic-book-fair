@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-08T21:56:31.802005+00:00",
+  "updated": "2026-12-10T00:54:49.507622+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9",
+      "title": "Separate Idea Generation from Evaluation",
+      "source": "Tidy First? (Kent Beck)",
+      "author": "Kent Beck",
+      "published": "2026-12-09T16:37:01+00:00",
+      "first_seen": "2026-12-10T00:54:49.507622+00:00",
+      "summary": "I referenced this one in my Human Needs post yesterday so wanted to send it out."
+    },
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-09T16:27:02+00:00",
+      "first_seen": "2026-12-10T00:54:49.507622+00:00",
+      "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI."
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
       "title": "What’s a “software factory” anyway?",
@@ -262,24 +280,6 @@
       "published": "2026-11-12T14:04:00+00:00",
       "first_seen": "2026-11-29T16:33:48.890096+00:00",
       "summary": "While my kids were growing up they were all in 4-H."
-    },
-    {
-      "url": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
-      "title": "aws-emulator",
-      "source": "Simon Willison – agentic-engineering",
-      "author": null,
-      "published": "2026-11-11T21:18:30+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "aws-emulator Finally, an official emulator from AWS to run tests against a local clone of their many different services without having to provision a paid API key to do so. It's written in Rust by a huge swarm of agents - 29,684 commits in the first three weeks of the project. Swaminathan (Swami) Sivasubramanian wrote about how it came to be in a guest post on Werner Vogels' blog. It currently requires Docker to run on macOS or Windows. I'm hoping they fix that in the future - it would be great if you could download a single binary and use that as part of a standard test suite in other languag"
-    },
-    {
-      "url": "https://martinfowler.com/articles/tests-as-data.html",
-      "title": "Tests as data: ensuring AI-generated code does what we want",
-      "source": "Martin Fowler",
-      "author": "Martin Fowler (martin@martinfowler.com)",
-      "published": "2026-11-11T15:17:00+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "Automated testing in the age of AI coding assistants is problematic: when AI agents write both production and test code, developers risk losing the assurance that automated tests protect against functional errors. Matteo Vaccari makes three claims: (1) when AI writes the code, developers become its customers; (2) therefore customer tests, not developer tests, become the primary contract between humans and AI; (3) moving that contract into test data rather than test code makes it easier to protect it from unexpected modifications by coding agents. All of this optimizes for human-readable tests "
     }
   ]
 }
