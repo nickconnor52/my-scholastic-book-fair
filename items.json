@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-10T00:54:49.507622+00:00",
+  "updated": "2026-12-11T03:27:05.290183+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://every.to/source-code/personal-software-with-ai-build-your-own-daw",
+      "title": "What Happens When Power Users Build Their Own Software?",
+      "source": "Every – Source Code",
+      "author": "Kieran Klaassen / Source Code",
+      "published": "2026-12-10T19:33:07+00:00",
+      "first_seen": "2026-12-11T03:27:05.290183+00:00",
+      "summary": "in Source Code Midjourney/Every illustration. After years of making music in Ableton, I finally got to design a digital audio workstation around the way I wanted to work Click here to read the full post Want the full text of all articles in RSS? Become a subscriber , or learn more ."
+    },
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+      "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-10T17:36:16+00:00",
+      "first_seen": "2026-12-11T03:27:05.290183+00:00",
+      "summary": "Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more"
+    },
     {
       "url": "https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9",
       "title": "Separate Idea Generation from Evaluation",
@@ -253,33 +271,6 @@
       "published": "2026-11-15T07:39:14+00:00",
       "first_seen": "2026-11-16T22:27:19.398851+00:00",
       "summary": "Interesting & joyful things from the previous week"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
-      "title": "The Pulse: What can we learn from the Railway hack?",
-      "source": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-11-12T18:53:19+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "Also: native mobile and frontend jobs are disappearing, how trust helps an “AI-native” engineering team to succeed, Carta starts selling a coding harness, and more"
-    },
-    {
-      "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
-      "title": "Bliki: Generated Glossary",
-      "source": "Martin Fowler",
-      "author": "Martin Fowler",
-      "published": "2026-11-12T14:15:00+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "When we use LLMs in a specialized domain, such as the operations of any reasonably-large organization, there is a lot of specialized vocabulary. Such words and specialized meanings will be foreign to an LLM because they aren't in its training set, making it harder for the LLM to be effective when doing tasks in that domain. One technique to aid this is to use an LLM to generate a glossary of the terminology in that domain, and make this glossary available for any LLMs doing work in those circumstances. The sources for the LLM can be any material within the organization concerned such as docume"
-    },
-    {
-      "url": "https://newsletter.kentbeck.com/p/toil-is-contextual",
-      "title": "“Toil” is Contextual",
-      "source": "Tidy First? (Kent Beck)",
-      "author": "Kent Beck",
-      "published": "2026-11-12T14:04:00+00:00",
-      "first_seen": "2026-11-29T16:33:48.890096+00:00",
-      "summary": "While my kids were growing up they were all in 4-H."
     }
   ]
 }
