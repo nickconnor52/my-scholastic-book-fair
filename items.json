@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-12T03:22:40.931443+00:00",
+  "updated": "2026-12-13T02:00:09.515435+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://lethain.com/everything-that-hasnt-changed/",
+      "title": "Everything that hasn't changed",
+      "source": "Irrational Exuberance (Will Larson)",
+      "author": null,
+      "published": "2026-12-12T13:00:00+00:00",
+      "first_seen": "2026-12-13T02:00:09.515435+00:00",
+      "summary": "Each time I log into Twitter X, I am bombarded by the idea that the world has changed. When I post on LinkedIn, the majority of replies give me strong LLM vibes, but honestly it’s unclear that the conversation quality has shifted much. I’m also, personally, having more fun working in software than I’ve had for many years, so I agree with the sensation that everything has changed. However, when we step away from the memes and the mania, it’s true that the tools have changed a tremendous amount, but most of what I have learned and lived over the past twenty years working in startups remains surp"
+    },
+    {
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "title": "Debugging Routers",
+      "source": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published": "2026-12-12T00:00:00+00:00",
+      "first_seen": "2026-12-13T02:00:09.515435+00:00",
+      "summary": "I have been using Pi quite excessively for things that are not coding. In particular, troubleshooting. Because it runs in a terminal, you can have it running on remote servers trivially and even in recovery consoles. Models for a while have also been really quite good at debugging networking equipment. Except that when that is your actual internet, then having it mess with the router often means that it loses connection to the token source, as it needs an internet connection to work. Last night I asked my agent to have a look at the modem that the ISP gave me. The customer support was already "
+    },
     {
       "url": "https://every.to/source-code/personal-software-with-ai-build-your-own-daw",
       "title": "What Happens When Power Users Build Their Own Software?",
