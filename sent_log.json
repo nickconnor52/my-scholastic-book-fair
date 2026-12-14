@@ -83,6 +83,55 @@
       "source": "Irrational Exuberance (Will Larson)",
       "week": "2026-11-22",
       "sent_at": "2026-11-29T16:23:35+00:00"
+    },
+    {
+      "url": "https://newsletter.kentbeck.com/p/human-needs-genie-needs",
+      "title": "Human Needs >> Genie Needs",
+      "source": "Tidy First? (Kent Beck)",
+      "week": "2026-12-06",
+      "sent_at": "2026-12-14T21:40:50+00:00"
+    },
+    {
+      "url": "https://lethain.com/independent-reproduction-of-results/",
+      "title": "Shaping the industry through independent reproduction of results within our companies",
+      "source": "Irrational Exuberance (Will Larson)",
+      "week": "2026-12-06",
+      "sent_at": "2026-12-14T21:40:51+00:00"
+    },
+    {
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "title": "Bob's Company",
+      "source": "Armin Ronacher",
+      "week": "2026-12-06",
+      "sent_at": "2026-12-14T21:40:51+00:00"
+    },
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "title": "How Ramp builds with AI",
+      "source": "The Pragmatic Engineer",
+      "week": "2026-12-06",
+      "sent_at": "2026-12-14T21:40:52+00:00"
+    },
+    {
+      "url": "https://lethain.com/everything-that-hasnt-changed/",
+      "title": "Everything that hasn't changed",
+      "source": "Irrational Exuberance (Will Larson)",
+      "week": "2026-12-13",
+      "sent_at": "2026-12-14T21:40:53+00:00"
+    },
+    {
+      "url": "https://lethain.com/security-strategy/",
+      "title": "Approaching security as risks accelerate.",
+      "source": "Irrational Exuberance (Will Larson)",
+      "week": "2026-12-13",
+      "sent_at": "2026-12-14T21:40:54+00:00"
+    },
+    {
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "title": "Debugging Routers",
+      "source": "Armin Ronacher",
+      "week": "2026-12-13",
+      "sent_at": "2026-12-14T21:40:54+00:00"
     }
   ]
 }
