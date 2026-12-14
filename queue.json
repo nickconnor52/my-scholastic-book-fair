@@ -1,3 +1,22 @@
 {
-  "items": []
+  "items": [
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory",
+      "title": "What’s a “software factory” anyway?",
+      "source": "The Pragmatic Engineer",
+      "week": "2026-12-14"
+    },
+    {
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "title": "A Language For Nobody",
+      "source": "Armin Ronacher",
+      "week": "2026-12-14"
+    },
+    {
+      "url": "https://newsletter.kentbeck.com/p/separate-idea-generation-from-evaluation-5b9",
+      "title": "Separate Idea Generation from Evaluation",
+      "source": "Tidy First? (Kent Beck)",
+      "week": "2026-12-14"
+    }
+  ]
 }
