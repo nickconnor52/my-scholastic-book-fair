@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-13T02:00:09.515435+00:00",
+  "updated": "2026-12-14T01:54:54.374864+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "title": "A Language For Nobody",
+      "source": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published": "2026-12-13T00:00:00+00:00",
+      "first_seen": "2026-12-14T01:54:54.374864+00:00",
+      "summary": "Earlier in the year I wrote about what a language for agents . The basic premise was that there would be languages for agents and probably that they take quite a bit of Go and effect systems. Mere ten months later and there has been a Cambrian explosion of people dabbling with languages for agents. But in some sense we have moved on so quickly that rather than sitting down and designing languages for agents, I think we have already reached the point where agents build languages for agents. Early Winners While last year there was a clear benefit to using Go as language, there has been a major m"
+    },
     {
       "url": "https://lethain.com/everything-that-hasnt-changed/",
       "title": "Everything that hasn't changed",
@@ -280,15 +289,6 @@
       "published": "2026-11-16T13:33:48+00:00",
       "first_seen": "2026-11-16T22:27:19.398851+00:00",
       "summary": "Microsoft CEO Satya Nadella on AI’s impact on software engineering, code verification, and engineers’ careers."
-    },
-    {
-      "url": "https://registerspill.thorstenball.com/p/joy-and-curiosity-106",
-      "title": "Joy & Curiosity #106",
-      "source": "Register Spill (Thorsten Ball)",
-      "author": "Thorsten Ball",
-      "published": "2026-11-15T07:39:14+00:00",
-      "first_seen": "2026-11-16T22:27:19.398851+00:00",
-      "summary": "Interesting & joyful things from the previous week"
     }
   ]
 }
