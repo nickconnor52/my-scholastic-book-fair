@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-16T04:45:07.004724+00:00",
+  "updated": "2026-12-16T19:55:21.486480+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+      "title": "Building AI agents with Angie Jones",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-16T17:06:32+00:00",
+      "first_seen": "2026-12-16T19:55:21.486480+00:00",
+      "summary": "Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own."
+    },
+    {
+      "url": "https://newsletter.kentbeck.com/p/tired-buildbuy-wired-ownrent",
+      "title": "Tired: Build/Buy, Wired: Own/Rent",
+      "source": "Tidy First? (Kent Beck)",
+      "author": "Kent Beck",
+      "published": "2026-12-16T14:02:58+00:00",
+      "first_seen": "2026-12-16T19:55:21.486480+00:00",
+      "summary": "I saw a poorly-thought-through take that because ChatGPT could calculate a paycheck given gross pay, deductions, and location that therefore Gusto was doomed (disclaimer: a large part of my theoretical net worth remains in Gusto options)."
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/exact-deepdive",
       "title": "One dev, a new language, three months: the story of Exact",
@@ -271,24 +289,6 @@
       "published": "2026-11-19T17:08:59+00:00",
       "first_seen": "2026-11-19T18:59:10.498275+00:00",
       "summary": "Also: Anthropic goes public with the largest-ever IPO, Meta frantically reverses shutdown of popular AI coding harness Conductor, and more"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
-      "title": "Software factories and code reviews with Harjot Gill",
-      "source": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-11-18T18:08:52+00:00",
-      "first_seen": "2026-11-18T18:51:15.425539+00:00",
-      "summary": "CodeRabbit CEO Harjot Gill explains how he shipped over 5,000 pull requests in a month, why he believes human code review is dead, and what he gets from spending $250,000 a month on AI."
-    },
-    {
-      "url": "https://martinfowler.com/articles/data-contracts.html",
-      "title": "Data Contracts",
-      "source": "Martin Fowler",
-      "author": "Martin Fowler (martin@martinfowler.com)",
-      "published": "2026-11-18T14:02:00+00:00",
-      "first_seen": "2026-11-18T18:51:15.425539+00:00",
-      "summary": "Data contracts are a way to describe the contents and guarantees of datasets. Simon Harrer and Arif Wider describe in detail what they are and how to use them. They apply practices from API design to data by treating them as data-providing services - such as data products - whose interfaces we want to define as clearly as possible. This approach significantly increases the robustness of large-scale data landscapes, and gives both people and AI agents the explicit, trustworthy metadata they need to work with data autonomously, which is why more and more enterprises are adopting them. more…"
     }
   ]
 }
