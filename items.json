@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-16T19:55:21.486480+00:00",
+  "updated": "2026-12-17T16:34:28.654259+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "title": "Owning the story and outsourcing visuals to AI",
+      "source": "Martin Fowler",
+      "author": "Martin Fowler (martin@martinfowler.com)",
+      "published": "2026-12-17T14:36:00+00:00",
+      "first_seen": "2026-12-17T16:34:28.654259+00:00",
+      "summary": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script gives AI a tight specification to design against — the same way a voiceover or piece-to-camera constrains AI-generated motion graphics. One-shotting the whole process without that discipline produces generic, wordy slides and plausible-sounding slop. Sumeet Gayathri Moghe urges us to own the narrative, and let AI handle the visuals. more…"
+    },
+    {
+      "url": "https://newsletter.kentbeck.com/p/human-need-mastery",
+      "title": "Human Need: Mastery",
+      "source": "Tidy First? (Kent Beck)",
+      "author": "Kent Beck",
+      "published": "2026-12-17T14:29:29+00:00",
+      "first_seen": "2026-12-17T16:34:28.654259+00:00",
+      "summary": "How would the genie look differently if it enabled users to master the topics it was applying?"
+    },
+    {
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "source": "Hamel Husain",
+      "author": "Antaripa Saha",
+      "published": "2026-12-17T08:00:00+00:00",
+      "first_seen": "2026-12-17T16:34:28.654259+00:00",
+      "summary": "Background Over the past few months, we’ve been investigating public AI benchmarks. Public benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. For example, you’ve probably seen charts like this whenever a new model is published: Click image to enlarge. The above chart plots the Artificial Analysis Index, a conglomerate of 9 benchmarks with arbitrary weights. 1 We’ve seen endless takes on social media proclaiming one model as the industry “winner” based on this measure. Many engineers and executives we know chose models primarily based on th"
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
       "title": "Building AI agents with Angie Jones",
