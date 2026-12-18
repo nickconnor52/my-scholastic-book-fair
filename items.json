@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-17T16:34:28.654259+00:00",
+  "updated": "2026-12-18T16:14:45.778763+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
+      "title": "The Pulse: Why did Outlook Email go down for 24 hours?",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-17T18:23:06+00:00",
+      "first_seen": "2026-12-18T16:14:45.778763+00:00",
+      "summary": "Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more"
+    },
     {
       "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
       "title": "Owning the story and outsourcing visuals to AI",
@@ -307,15 +316,6 @@
       "published": "2026-11-20T18:38:00+00:00",
       "first_seen": "2026-11-21T17:31:59.901017+00:00",
       "summary": "Marcus Borg recounts an experiment to investigate if healthy code was cheaper for agents to review . Between a typical unhealthy pull request (CodeHealth 2.8) and a typical healthy one (9.7), that adds up to 22 to 35%. The measures of health come from CodeScene. The experiment looked at three LLMs, 465 pull requests on 246 open source repositories. Each pull request was put through a review and fix pipeline involving five agents. They also looked at which code smells led to increased costs: they highlighted Complex Method and Complex Conditional from the smells identified by CodeScene. Another"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
-      "title": "The Pulse: Is Amazon’s writing culture collapsing because of AI?",
-      "source": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-11-19T17:08:59+00:00",
-      "first_seen": "2026-11-19T18:59:10.498275+00:00",
-      "summary": "Also: Anthropic goes public with the largest-ever IPO, Meta frantically reverses shutdown of popular AI coding harness Conductor, and more"
     }
   ]
 }
