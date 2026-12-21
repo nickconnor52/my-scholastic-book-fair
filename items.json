@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-20T15:41:21.127278+00:00",
+  "updated": "2026-12-21T19:49:24.908855+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://lethain.com/2026-in-review/",
+      "title": "2026 in review.",
+      "source": "Irrational Exuberance (Will Larson)",
+      "author": null,
+      "published": "2026-12-20T15:00:00+00:00",
+      "first_seen": "2026-12-21T19:49:24.908855+00:00",
+      "summary": "This has been the most chaotic year professionally in recent memory for me, and I’ve learned more this year than I have in some three- or four- year stretches earlier in my career. It’s also been a good family year. These are my notes. Previously: 2025 , 2024 , 2023 , 2022 , 2021 , 2020 , 2019 , 2018 , 2017 Goals This is my tenth year of writing publicly about my goals. A decade in, I have some thoughts on the process, but first let’s check in on my decade goals I last revised in 2022 : [Completed] Write at least four good blog posts each year. Shipping 100+ PRs to production in a week , “Buil"
+    },
+    {
+      "url": "https://lethain.com/eval-eng-perf-2026/",
+      "title": "Has evaluating engineering performance changed in 2026?",
+      "source": "Irrational Exuberance (Will Larson)",
+      "author": null,
+      "published": "2026-12-20T13:00:00+00:00",
+      "first_seen": "2026-12-21T19:49:24.908855+00:00",
+      "summary": "Part of my recent talk at Linear Orbit , about everything that hasn’t changed in the past few years, focuses on the many times I’ve had to relearn practices and tools over the course of my career. An attendee earlier in their career sent me a follow-up question that flips the premise a bit: I’m particularly interested in how early-career engineers can develop independent technical judgment when AI is increasingly capable of handling the work through which that judgment was traditionally developed. If you were starting your engineering career today, what would you deliberately invest your time "
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go",
       "title": "The Pulse: Why did Outlook Email go down for 24 hours?",

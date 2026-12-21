@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:41:21.127278+00:00",
+  "updated": "2026-12-21T19:49:24.908855+00:00",
   "feeds": [
     {
       "name": "Simon Willison \u2013 agentic-engineering",
@@ -70,7 +70,7 @@
       "url": "https://lethain.com/feeds/",
       "ok": true,
       "http_status": 200,
-      "entries": 12,
+      "entries": 11,
       "error": null
     }
   ]
