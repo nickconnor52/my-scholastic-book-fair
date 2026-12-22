@@ -1,7 +1,43 @@
 {
-  "updated": "2026-12-21T19:49:24.908855+00:00",
+  "updated": "2026-12-22T17:33:26.425863+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
+      "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-22T15:35:03+00:00",
+      "first_seen": "2026-12-22T17:33:26.425863+00:00",
+      "summary": "Building software factories, organizational change from the inside, & reflections from veteran software engineers – plus links to 36 more essays by hands-on software professionals"
+    },
+    {
+      "url": "https://newsletter.kentbeck.com/p/human-need-significance",
+      "title": "Human Need: Significance",
+      "source": "Tidy First? (Kent Beck)",
+      "author": "Kent Beck",
+      "published": "2026-12-22T14:22:28+00:00",
+      "first_seen": "2026-12-22T17:33:26.425863+00:00",
+      "summary": "I once rode around the small town I was living in at the time with a contractor who kept pointing out, “We built that office."
+    },
+    {
+      "url": "https://newsletter.kentbeck.com/p/genie-session-recap-using-googles",
+      "title": "Genie Session Recap: Using Google’s Antigravity to Search for Beauty",
+      "source": "Tidy First? (Kent Beck)",
+      "author": "Kent Beck",
+      "published": "2026-12-22T02:47:32+00:00",
+      "first_seen": "2026-12-22T17:33:26.425863+00:00",
+      "summary": "About a month ago, I finished a full day of augmented development and realized I felt drained."
+    },
+    {
+      "url": "https://martinfowler.com/fragments/2026-12-21.html",
+      "title": "Fragments: December 21",
+      "source": "Martin Fowler",
+      "author": "Martin Fowler (martin@martinfowler.com)",
+      "published": "2026-12-21T20:38:00+00:00",
+      "first_seen": "2026-12-22T17:33:26.425863+00:00",
+      "summary": "Here’s a second batch of notes from the Thoughtworks Future of Software Development Retreat in Rishikesh. In one conversation about AI my interlocutor observed that the limit on how fast you can make a car go is its brakes. That brought to mind a rare thing for me - a sporting analogy. In the 60’s and 70’s Formula 1 cars had powerful engines, but the safety measures didn’t keep up. So during that period a couple of drivers a year were killed, until the sport got safety under control. We seem to be in this mindset at the moment, engines full-steam ahead, but little care about the consequences. "
+    },
     {
       "url": "https://lethain.com/2026-in-review/",
       "title": "2026 in review.",
