@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-22T17:33:26.425863+00:00",
+  "updated": "2026-12-23T17:16:38.699808+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
+      "title": "The Pragmatic Engineer in 2026",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-23T13:02:41+00:00",
+      "first_seen": "2026-12-23T17:16:38.699808+00:00",
+      "summary": "This year’s most popular articles and podcast episodes – plus some personal favorites. Also, reflections on 12 months in which A LOT changed in tech"
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/essay-challenge-part-2",
       "title": "The Pragmatic Engineer essay challenge: category winners and essays worth reading (Part 2)",
@@ -307,33 +316,6 @@
       "published": "2026-11-25T17:31:32+00:00",
       "first_seen": "2026-11-25T19:56:25.343727+00:00",
       "summary": "Katelyn Lesse explains how Anthropic rewrote Claude’s API in Rust and how AI agents are changing engineering at the company."
-    },
-    {
-      "url": "https://newsletter.kentbeck.com/p/you-dont-get-paid-for-what-you-did",
-      "title": "You Don’t Get Paid For What You Did, But For What You’re Going To Do",
-      "source": "Tidy First? (Kent Beck)",
-      "author": "Kent Beck",
-      "published": "2026-11-25T14:36:09+00:00",
-      "first_seen": "2026-11-29T16:33:48.890096+00:00",
-      "summary": "Not the first time I’ve seen this:"
-    },
-    {
-      "url": "https://lucumr.pocoo.org/2026/11/25/poisoning/",
-      "title": "Abolish Lock Poisoning",
-      "source": "Armin Ronacher",
-      "author": "Armin Ronacher",
-      "published": "2026-11-25T00:00:00+00:00",
-      "first_seen": "2026-11-25T19:56:25.343727+00:00",
-      "summary": "Rust has a curious feature that I don’t think the language would land today, if it was not there for a long time: mutex poisoning. When some Rust code panics while holding a std::sync::Mutex , the mutex is poisoned . That means that any further call to lock() returns a PoisonError . The motivation for this feature is that an object might have some internal invariants that need to be upheld and panicking in the wrong moment might invalidate reasonable at and leave an object behind in a broken state. Personally I absolutely hate this feature as it has bitten me so many times and I cannot once re"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
-      "title": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
-      "source": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-11-24T19:16:38+00:00",
-      "first_seen": "2026-11-24T20:39:28.388570+00:00",
-      "summary": "How is AI changing the way we build software? Excerpts from three category winners of our recent essay contest, with links to 40 more by software engineers and experts"
     }
   ]
 }
