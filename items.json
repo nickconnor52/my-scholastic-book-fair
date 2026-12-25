@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:16:10.249243+00:00",
+  "updated": "2026-12-25T17:15:11.063631+00:00",
   "window_days": 28,
   "items": [
     {
@@ -298,15 +298,6 @@
       "published": "2026-11-28T00:00:00+00:00",
       "first_seen": "2026-11-29T18:41:45.301679+00:00",
       "summary": "Bob loves cars and is a former software engineer turned small business owner. In 1999, at the age of 21, he built a thingamabob and sold a few thousand copies when you could make money with that. Over the next 27 years he has built out a small software company selling software to car enthusiasts and mechanics that employs 16 engineers. He hasn’t been hands on for two decades but his software company still sells various random niche software for the same people. He never paid his employees particularly well, but he has never let anyone go and people had a stable place to work. Personally he has"
-    },
-    {
-      "url": "https://lethain.com/independent-reproduction-of-results/",
-      "title": "Shaping the industry through independent reproduction of results within our companies",
-      "source": "Irrational Exuberance (Will Larson)",
-      "author": null,
-      "published": "2026-11-27T13:00:00+00:00",
-      "first_seen": "2026-11-28T18:15:29.016061+00:00",
-      "summary": "A friend who angel invests shared that some of his pre-seed investments are considering shutting down before even trying to raise their next round. This isn’t super surprising; many early-stage startups are struggling to hit the growth expectations to raise, which are extremely high at the moment, but what’s been interesting is why these companies are losing confidence: they’re just not sure there’s a need for software anymore, given how rapidly a good harness with a frontier model can build. This anxiety about the future isn’t limited to young startups; you can find it in startups of almost a"
     }
   ]
 }
