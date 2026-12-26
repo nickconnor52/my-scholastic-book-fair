@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:15:11.063631+00:00",
+  "updated": "2026-12-26T16:24:25.942486+00:00",
   "window_days": 28,
   "items": [
     {
@@ -289,15 +289,6 @@
       "published": "2026-12-01T16:17:11+00:00",
       "first_seen": "2026-12-02T07:58:41.754313+00:00",
       "summary": "Overview of seven key decisions that turned a finance company “AI-native” within two years. Could it be a blueprint for success in the AI era? Deepdive"
-    },
-    {
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "title": "Bob’s Company",
-      "source": "Armin Ronacher",
-      "author": "Armin Ronacher",
-      "published": "2026-11-28T00:00:00+00:00",
-      "first_seen": "2026-11-29T18:41:45.301679+00:00",
-      "summary": "Bob loves cars and is a former software engineer turned small business owner. In 1999, at the age of 21, he built a thingamabob and sold a few thousand copies when you could make money with that. Over the next 27 years he has built out a small software company selling software to car enthusiasts and mechanics that employs 16 engineers. He hasn’t been hands on for two decades but his software company still sells various random niche software for the same people. He never paid his employees particularly well, but he has never let anyone go and people had a stable place to work. Personally he has"
     }
   ]
 }
