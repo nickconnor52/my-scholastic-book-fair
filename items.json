@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-26T16:24:25.942486+00:00",
+  "updated": "2026-12-27T16:58:09.784043+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "title": "Endings and Beginnings",
+      "source": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published": "2026-12-27T00:00:00+00:00",
+      "first_seen": "2026-12-27T16:58:09.784043+00:00",
+      "summary": "Looking back at this year, I was very wrong. In January I was convinced that models had peaked and that we had already seen most of the change they would bring to software engineering. It felt this way because the way we wrote software throughout most of 2026 was more or less the same and the code we produced looked similar too. But the shift in capabilities of the models has fundamentally changed my view of the world. If I look at what models do today versus what they did a year ago, it’s clear that profound changes are happening to our industry. New Bottlenecks At the beginning of the year I"
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026",
       "title": "The Pragmatic Engineer in 2026",
