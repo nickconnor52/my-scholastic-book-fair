@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-27T16:58:09.784043+00:00",
+  "updated": "2026-12-28T20:49:08.243027+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.kentbeck.com/p/human-need-economics-orxx-through",
+      "title": "Human Need: Economics OrXX Through Humanity",
+      "source": "Tidy First? (Kent Beck)",
+      "author": "Kent Beck",
+      "published": "2026-12-28T15:42:30+00:00",
+      "first_seen": "2026-12-28T20:49:08.243027+00:00",
+      "summary": "(Can’t put strikethroughs in Substack titles.)"
+    },
     {
       "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
       "title": "Endings and Beginnings",
