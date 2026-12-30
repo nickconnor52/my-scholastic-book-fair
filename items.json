@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-29T17:59:54.523652+00:00",
+  "updated": "2026-12-30T21:15:20.433940+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
+      "title": "Creating your own luck in the tech industry with swyx",
+      "source": "The Pragmatic Engineer",
+      "author": "Gergely Orosz",
+      "published": "2026-12-30T16:11:37+00:00",
+      "first_seen": "2026-12-30T21:15:20.433940+00:00",
+      "summary": "Shawn “swyx” Wang shares how learning in public helped him break into software engineering at 30, why he bet early on AI engineering, and what he learned from passing up opportunities at Anthropic and Vercel."
+    },
+    {
+      "url": "https://newsletter.kentbeck.com/p/human-need-connection",
+      "title": "Human Need: Connection",
+      "source": "Tidy First? (Kent Beck)",
+      "author": "Kent Beck",
+      "published": "2026-12-30T15:43:30+00:00",
+      "first_seen": "2026-12-30T21:15:20.433940+00:00",
+      "summary": "Look, I say this as an autistic person who finds people baffling & (frequently) annoying, but my life & my work go better when I’m connected to other people."
+    },
     {
       "url": "https://newsletter.kentbeck.com/p/human-need-economics-orxx-through",
       "title": "Human Need: Economics OrXX Through Humanity",
@@ -289,15 +307,6 @@
       "published": "2026-12-03T17:10:07+00:00",
       "first_seen": "2026-12-04T19:03:37.255029+00:00",
       "summary": "Read more"
-    },
-    {
-      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-      "title": "How Ramp builds with AI",
-      "source": "The Pragmatic Engineer",
-      "author": "Gergely Orosz",
-      "published": "2026-12-02T16:56:36+00:00",
-      "first_seen": "2026-12-03T12:37:49.886385+00:00",
-      "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products."
     }
   ]
 }
