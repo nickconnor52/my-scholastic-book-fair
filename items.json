@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-31T17:54:43.712563+00:00",
+  "updated": "2027-01-01T18:12:43.869884+00:00",
   "window_days": 28,
   "items": [
+    {
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "title": "Agents Don’t Hallucinate",
+      "source": "Armin Ronacher",
+      "author": "Armin Ronacher",
+      "published": "2027-01-01T00:00:00+00:00",
+      "first_seen": "2027-01-01T18:12:43.869884+00:00",
+      "summary": "“LLMs are bad at X” is a pretty common trope I see very often when it comes to people talking about what LLMs can do. I personally have adopted the view of “LLMs are good at everything that lends itself to in-context learning”, which turns out to be a ton. In-context learning is the ability of a model to adapt its behavior based on information in its current input. This can either come from the initial prompt or as a result of tool calls in the conversation history. In practice, it means that on current-generation models, a ton of problems can be solved with in-context learning even if they ar"
+    },
     {
       "url": "https://newsletter.pragmaticengineer.com/p/creating-your-own-luck-in-the-tech",
       "title": "Creating your own luck in the tech industry with swyx",
@@ -280,15 +289,6 @@
       "published": "2026-12-05T14:40:00+00:00",
       "first_seen": "2026-12-05T18:46:30.855747+00:00",
       "summary": "I’ve been on vacation for most of the last couple of weeks, enjoying exploring the gardens of Japan. While gazing at the colorful display of Japanese maples, I’ve monitored the growing saga about Jenson Huang and Nvidia and had some thoughts to share. However most of them were excellently expressed in this post from Henry Farrell Huang’s reinstatement marks the merging of the Trump administration’s lawlessness with Silicon Valley’s detestation for accountability, in a moment where there is massive popular resentment of how politicians and tech executives are putting themselves above the law. S"
-    },
-    {
-      "url": "https://newsletter.kentbeck.com/p/human-needs-genie-needs",
-      "title": "Human Needs >> Genie Needs",
-      "source": "Tidy First? (Kent Beck)",
-      "author": "Kent Beck",
-      "published": "2026-12-04T14:14:27+00:00",
-      "first_seen": "2026-12-04T19:03:37.255029+00:00",
-      "summary": "A what-if"
     }
   ]
 }
